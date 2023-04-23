@@ -1,1 +1,1 @@
-Welcome to the vacayMate wiki!
+https://hyunjoogo.notion.site/B-60ac0c6b93a54a8f8e2b90bb85582512
